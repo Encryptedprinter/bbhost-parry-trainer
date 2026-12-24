@@ -1,24 +1,26 @@
-# Parry Trainer for bbhost
+# Parry Visualizer for bbhost
 
 Lock on to an enemy and a small gem floats over its head. **Orange-red:** a shot would not parry it now. **Blue-green:** shoot now, the attack can be parried. A plugin for [bbhost](https://github.com/droogie/bbhost) (Bloodborne on PC), switched on in bbhost's own Plugins list.
 
-**[Download the zip (v1.0 beta)](https://github.com/Encryptedprinter/bbhost-parry-trainer/releases/download/v1.0-beta/Parry-Trainer-for-bbhost-v1.0-beta.zip)**
+**[Download the zip (v1.0.1 beta)](https://github.com/Encryptedprinter/bbhost-parry-visualizer/releases/download/v1.0.1-beta/Parry-Visualizer-for-bbhost-v1.0.1-beta.zip)**
 
-The same trainer exists for bbport: [Parry Trainer for bbport](https://github.com/Encryptedprinter/bbport-parry-trainer).
+The same visualizer exists for bbport: [Parry Visualizer for bbport](https://github.com/Encryptedprinter/bbport-parry-visualizer).
 
 - Shows the game's own parry window, so it works on everything that can be parried by a shot
 - Silent, and it changes nothing about the fight: it only reads the game's memory
 - One file, no installer, nothing outside bbhost's plugins folder
 
-This is a **beta**: the trainer itself has been in use for weeks on bbport, but this bbhost plugin is new. If something looks wrong, please open an issue.
+This is a **beta**: the visualizer itself has been in use for weeks on bbport, but this bbhost plugin is new. If something looks wrong, please open an issue.
 
 ## Install
 
 1. Close bbhost.
 2. Put `parry_trainer.dll` in bbhost's `plugins` folder (the one next to `bbhost.exe`, where `iso.dll` is).
-3. Start bbhost. In the setup window's **Plugins** tab, switch on **Parry Trainer**.
+3. Start bbhost. In the setup window's **Plugins** tab, switch on **Parry Visualizer**.
 
 To remove it, switch it off or delete `parry_trainer.dll`.
+
+This plugin was called **Parry Trainer** until December 2026. The file and its settings keep the old name, so updating is just replacing `parry_trainer.dll`; your settings stay.
 
 Gem too big, too high, too dark? The plugin's settings (gem size, height above the lock-on point, brightness, and a switch for the gem) are in the Plugins tab and in the in-game plugin menu, and take effect at once.
 

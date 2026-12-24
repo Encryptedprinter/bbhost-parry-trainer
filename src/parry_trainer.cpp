@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Parry Trainer for bbhost: a gem over the enemy you are locked on to. Orange-red: a shot would not parry now.
-// Blue-green: it would. Port of the Parry Trainer for bbport (github.com/Encryptedprinter/bbport-parry-trainer).
+// Parry Visualizer for bbhost: a gem over the enemy you are locked on to. Orange-red: a shot would not parry now.
+// Blue-green: it would. Port of the Parry Visualizer for bbport (github.com/Encryptedprinter/bbport-parry-visualizer).
 //
 // How it works (game 1.09, Binary Ninja addresses = bbport's + 0x400000):
 //   the parry window   the game puts SpEffect 50 ("can be broken by a gunshot") on an enemy while its attack can be
@@ -23,11 +23,11 @@
 #include <vulkan/vulkan.h>
 #include "bbhost_plugin.h"
 
-#define PT_VERSION "1.0.0-beta"
+#define PT_VERSION "1.0.1-beta"
 
 extern "C" {
 BB_PLUGIN_EXPORT extern const BbPluginInfo bb_plugin_info = {
-    29, BB_PLUGIN_OPT_IN, "parry_trainer", "Parry Trainer", PT_VERSION, "Carver & Claude",
+    29, BB_PLUGIN_OPT_IN, "parry_trainer", "Parry Visualizer", PT_VERSION, "Carver & Claude",
     "A gem over the enemy you are locked on to: orange-red, and blue-green while a gunshot would parry it."};
 
 BB_PLUGIN_EXPORT extern const BbOption bb_plugin_options[] = {
